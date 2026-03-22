@@ -1,16 +1,29 @@
 # Website Specification — Personal One-Pager
 
 ## Summary
-Goal: Generate consulting and advisory inquiries related to digital transformation, IT restructuring, and enterprise technology operations.
+Goal: Generate high-quality consulting inquiries for digital transformation and IT restructuring.
 
-Target Audience: Senior decision-makers in companies undergoing digital transformation or operational technology restructuring.
+Target Audience:
+Executives responsible for complex transformation (CEO, CIO, CTO, transformation leads).
 
-Primary CTA: Request a consultation
+Primary CTA:
+Request a consultation
 
-Visual Vibe: Minimal executive, quiet luxury
+Visual Style:
+Minimal executive, quiet luxury, consulting-grade
 
-Positioning:
-Senior technology and operations executive with 20+ years leading enterprise IT transformation and operational restructuring across multinational environments.
+---
+
+## Positioning
+
+Headline:
+Transforming Enterprise Technology Into Business Advantage
+
+Subheadline:
+Advisor to companies navigating digital transformation, IT restructuring, and complex operational change.
+
+Tone:
+Confident, minimal, executive. No marketing language.
 
 ---
 
@@ -24,59 +37,89 @@ Technology & Operations Executive
 Digital Transformation Advisor
 
 ### Bio
-Senior manager with 20+ years of experience running large-scale technology operations and transformation programs across multinational environments.
-
-### Strengths
-- Operational Strategy & Planning
-- IT & Digital Transformation
-- Change & Risk Management
-- Business Performance
-- Stakeholder Management
-
-### Highlights
-- Workforce optimization by 30%
-- $30M revenue growth
-- 35–40% cost reduction
-- 700+ servers cloud consolidation
-- 14 countries transformation program
-
-### Experience
-- COO — DSU Project
-- COO — Iqon
-- Operations Manager — BEETOO
-- Operations Manager — Neftetechservice
-
-### Education
-- EMBA — SKOLKOVO
-- MSc — IT & Telecommunications
+Senior executive with 20+ years leading enterprise IT transformation, operational restructuring, and large-scale technology programs across multinational environments.
 
 ---
 
-## Structure
+## Core Expertise
 
-1. Hero — Name, title, CTA
-2. Profile — Bio
-3. Expertise — Strengths
-4. Achievements — Impact
-5. Experience — Roles
+- Enterprise IT transformation
+- Operational restructuring
+- Digital strategy execution
+- Infrastructure optimization
+- Performance and cost improvement
+
+---
+
+## Selected Impact
+
+- Workforce optimization: -30%
+- Cost reduction: 35–40%
+- Revenue growth: $30M in 3 years
+- Infrastructure: 700+ servers consolidated
+- Transformations: 14 countries / 40 subsidiaries
+
+---
+
+## Experience
+
+COO — DSU Project  
+COO — Iqon  
+Operations Manager — BEETOO  
+Operations Manager — Neftetechservice  
+
+---
+
+## Education
+
+EMBA — SKOLKOVO  
+MSc — IT & Telecommunications  
+
+---
+
+## Page Structure
+
+1. Hero
+- Name
+- Headline
+- Subheadline
+- CTA
+
+2. Profile
+- Bio
+
+3. Expertise
+- Capabilities
+
+4. Impact
+- Key results
+
+5. Experience
+- Roles
+
 6. Education
-7. Contact — Form only
+
+7. CTA Section
+- Consultation form
 
 ---
 
-## Visual
+## Visual Direction
 
-- Clean layout, large spacing
-- Neutral palette (white, charcoal, navy)
+- Clean layout
+- Large spacing
+- Neutral palette (white / charcoal / deep blue)
 - Strong typography
-- Subtle animations
-- Mobile-first
+- Subtle motion only
 
 ---
 
 ## CTA Section
 
-Form fields:
+Headline:
+Discuss Your Transformation Challenge
+
+Fields:
 - Name
 - Email
 - Company
@@ -84,8 +127,17 @@ Form fields:
 
 ---
 
-## TODO
+## Requirements
 
-- Photo
+- Smooth scrolling
+- Mobile-first
+- CTA always visible
+- No clutter
+
+---
+
+## Assets Needed
+
+- Portrait photo
 - LinkedIn link
-- Email endpoint
+- Contact email
